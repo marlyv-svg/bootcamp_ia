@@ -1,0 +1,5 @@
+git add . 
+git commit -m "primer commit"
+git status
+git log
+git branch
